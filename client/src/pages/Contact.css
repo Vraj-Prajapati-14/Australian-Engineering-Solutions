@@ -1,0 +1,105 @@
+/* Contact Page Modern Styles */
+.contact-page {
+  padding: 48px 0 64px 0;
+  min-height: 60vh;
+  background: #f5f7fa;
+}
+
+.contact-hero {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.contact-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+.contact-hero p {
+  color: #6b7280;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+.contact-form {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(30,58,138,0.07);
+  padding: 32px 32px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #f8fafc;
+  color: #1e293b;
+  transition: border 0.2s;
+  margin-bottom: 0;
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: #1e3a8a;
+  outline: none;
+  background: #fff;
+}
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.btn.btn-primary {
+  background: linear-gradient(90deg, #1e3a8a 0%, #3b82f6 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(30,58,138,0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+  margin-top: 8px;
+}
+.btn.btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+.btn.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(90deg, #3b82f6 0%, #1e3a8a 100%);
+  box-shadow: 0 4px 16px rgba(30,58,138,0.12);
+}
+
+@media (max-width: 900px) {
+  .contact-form {
+    padding: 20px 8px 16px 8px;
+  }
+}
+@media (max-width: 700px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .contact-form {
+    padding: 12px 2px 8px 2px;
+  }
+  .contact-hero h1 {
+    font-size: 2rem;
+  }
+} 

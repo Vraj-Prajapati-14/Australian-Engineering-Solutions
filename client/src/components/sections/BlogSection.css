@@ -1,0 +1,9 @@
+.blog-section {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-primary);
+}
+
+.blog-cta {
+  text-align: center;
+  margin-top: var(--spacing-xl);
+} 

@@ -1,0 +1,9 @@
+.contact-section {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-secondary);
+}
+
+.contact-cta {
+  text-align: center;
+  margin-top: var(--spacing-xl);
+} 

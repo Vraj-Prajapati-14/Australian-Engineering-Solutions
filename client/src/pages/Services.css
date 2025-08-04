@@ -1,0 +1,194 @@
+.services-page {
+  padding: 60px 0 40px 0;
+  min-height: 100vh;
+  background: #f5f7fa;
+  margin-top: 80px;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.services-hero {
+  text-align: center;
+  margin-bottom: 48px;
+}
+.services-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  letter-spacing: -1px;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+.services-subtitle {
+  color: #6c757d;
+  font-size: 1.18rem;
+  margin-bottom: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.services-categories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.services-category-block {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(30,58,138,0.08);
+  padding: 40px 32px 32px 32px;
+  margin-bottom: 0;
+}
+
+.services-category-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 1.5rem;
+  letter-spacing: -1px;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  border-left: 5px solid #667eea;
+  padding-left: 18px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.service-card {
+  background: #f8f9fa;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(102,126,234,0.06);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  border: 1.5px solid #e1e5e9;
+}
+
+.service-card:hover {
+  box-shadow: 0 16px 48px rgba(102,126,234,0.13);
+  transform: translateY(-4px) scale(1.02);
+  border-color: #667eea;
+}
+
+.service-card-image {
+  width: 100%;
+  height: 210px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1.5px solid #e1e5e9;
+}
+
+.service-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0 0 0 0;
+}
+
+.image-placeholder {
+  color: #aaa;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.service-card-content {
+  padding: 28px 22px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.service-card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 0.7rem;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.service-card-desc {
+  color: #6c757d;
+  font-size: 1.05rem;
+  margin-bottom: 1.2rem;
+  flex: 1;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.service-details-btn {
+  align-self: flex-start;
+  margin-top: auto;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+.btn-outline:hover {
+  background: #667eea;
+  color: white;
+}
+
+.no-services {
+  text-align: center;
+  color: #aaa;
+  font-size: 1.2rem;
+  margin-top: 60px;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #e1e5e9;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 80px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 900px) {
+  .services-category-block {
+    padding: 24px 8px 18px 8px;
+  }
+  .services-category-title {
+    font-size: 1.3rem;
+    padding-left: 10px;
+  }
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .service-card-content {
+    padding: 16px 10px 14px 10px;
+  }
+} 
